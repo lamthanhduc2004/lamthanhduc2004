@@ -1,3 +1,10 @@
+// ========================================================
+// BAI 1 - TRR1001
+// DO THI VO HUONG
+// INPUT: MA TRAN KE
+// t = 1: TINH BAC CAC DINH
+// t = 2: XUAT DANH SACH CANH
+// ========================================================
 
 #include <bits/stdc++.h>
 using namespace std;
@@ -133,6 +140,14 @@ int main() {
 */
 
 
+
+// ========================================================
+// BAI 2 - TRR1002
+// DO THI VO HUONG
+// INPUT: MA TRAN KE
+// t = 1: TINH BAC CAC DINH
+// t = 2: XUAT DANH SACH KE
+// ========================================================
 
 #include <bits/stdc++.h>
 using namespace std;
@@ -278,6 +293,14 @@ int main() {
 */
 
 
+
+// ========================================================
+// BAI 3 - TRR1004
+// DO THI VO HUONG
+// INPUT: DANH SACH CANH (n, m, m CAP u v)
+// t = 1: TINH BAC CAC DINH
+// t = 2: XUAT MA TRAN KE
+// ========================================================
 
 #include <bits/stdc++.h>
 using namespace std;
@@ -429,6 +452,14 @@ int main() {
 
 
 
+// ========================================================
+// BAI 4 - TRR1007
+// DO THI VO HUONG
+// INPUT: DANH SACH KE (n DONG, MOI DONG k v1 v2 ... vk)
+// t = 1: TINH BAC CAC DINH
+// t = 2: XUAT MA TRAN KE
+// ========================================================
+
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -575,6 +606,14 @@ int main() {
 */
 
 
+
+// ========================================================
+// BAI 5 - TRR1012
+// DO THI CO HUONG
+// INPUT: MA TRAN KE
+// t = 1: TINH BAN BAC VAO VA BAN BAC RA
+// t = 2: XUAT DANH SACH CUNG
+// ========================================================
 
 #include <bits/stdc++.h>
 using namespace std;
@@ -727,6 +766,14 @@ int main() {
 */
 
 
+
+// ========================================================
+// BAI 6 - TRR1003
+// DO THI VO HUONG
+// INPUT: MA TRAN KE
+// t = 1: TINH BAC CAC DINH
+// t = 2: XUAT MA TRAN LIEN THUOC (n HANG, m COT)
+// ========================================================
 
 #include <bits/stdc++.h>
 using namespace std;
@@ -899,6 +946,15 @@ int main() {
 */
 
 
+
+// ========================================================
+// BAI 7 - TRR2012
+// DO THI VO HUONG
+// INPUT: MA TRAN KE
+// YEU CAU: TIM CAC THANH PHAN LIEN THONG BANG BFS
+// OUTPUT: SO THANH PHAN VA CAC DINH THUOC TUNG THANH PHAN
+// KHONG CO BIEN t
+// ========================================================
 
 #include <bits/stdc++.h>
 using namespace std;
@@ -1104,6 +1160,15 @@ int main() {
 
 
 
+// ========================================================
+// BAI 8 - TRR2021
+// DO THI VO HUONG
+// INPUT: MA TRAN KE
+// YEU CAU: TIM DINH TRU BANG DFS
+// OUTPUT: SO DINH TRU VA DANH SACH DINH TRU
+// KHONG CO BIEN t
+// ========================================================
+
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -1308,6 +1373,15 @@ int main() {
 
 
 
+// ========================================================
+// BAI 9 - TRR2027
+// DO THI VO HUONG
+// INPUT: MA TRAN KE
+// YEU CAU: TIM CANH CAU BANG DFS
+// OUTPUT: SO CANH CAU VA DANH SACH CANH CAU
+// KHONG CO BIEN t
+// ========================================================
+
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -1490,6 +1564,15 @@ int main() {
 */
 
 
+
+// ========================================================
+// BAI 10 - TRR4001
+// DO THI VO HUONG
+// INPUT: MA TRAN KE VA DINH XUAT PHAT s
+// t = 1: TIM CAY KHUNG BANG DFS
+// t = 2: TIM CAY KHUNG BANG BFS
+// OUTPUT: SO CANH CAY KHUNG VA DANH SACH CANH
+// ========================================================
 
 #include <bits/stdc++.h>
 using namespace std;
@@ -1712,6 +1795,10 @@ int main() {
 
 
 
+// ========================================================
+// TONG KET 1 - BA CACH NHAP DU LIEU DO THI
+// ========================================================
+
 // A. MA TRAN KE
 
 for (int i = 1; i <= n; i++)
@@ -1745,6 +1832,11 @@ for (int i = 1; i <= n; i++) {
 }
 
 
+
+// ========================================================
+// TONG KET 2 - DFS VA DEM THANH PHAN LIEN THONG
+// AP DUNG CHO LIEN THONG, DINH TRU, CANH CAU
+// ========================================================
 
 void DFS(int u) {
     visited[u] = true;
